@@ -1,0 +1,203 @@
+{
+  "heading": "HCF AND LCM REAL WORLD PROBLEMS",
+  "topics": [
+    {
+      "heading": "HCF AND LCM REAL WORLD PROBLEMS",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A baker has 48 chocolate muffins and 36 vanilla muffins. He wants to pack them into boxes with the same number of each type. What is the greatest number of boxes he can make?"],
+    "options": [{"text": "6"}, {"text": "8"}, {"text": "12"}, {"text": "16"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["A farmer has 80 carrots and 64 potatoes. He wants to group them into bundles with the same number of each. What is the maximum number of bundles?"],
+    "options": [{"text": "8"}, {"text": "16"}, {"text": "20"}, {"text": "24"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Alex and Ben are planting trees in a park. Alex plants 6 trees in a row, while Ben plants 8 trees in a row. If they end up planting the same number of trees, what is the smallest number of trees each could have planted?"],
+    "options": [{"text": "14"}, {"text": "16"}, {"text": "24"}, {"text": "48"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": ["Sarah and Emily are making bracelets to sell at a craft fair. Sarah makes bracelets in sets of 4, while Emily makes them in sets of 6. If they both end up making the same total number of bracelets, what is the smallest number of bracelets each could have made?"],
+    "options": [{"text": "12"}, {"text": "14"}, {"text": "18"}, {"text": "24"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": ["A decorator has 54 red ribbons and 72 blue ribbons. She wants to divide them into sets with equal numbers of each. What is the largest number of sets she can create?"],
+    "options": [{"text": "9"}, {"text": "12"}, {"text": "18"}, {"text": "24"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["What is the least number of saplings that can be arranged in rows of 10, 20, or 25 without leaving any out?"],
+    "options": [{"text": "50"}, {"text": "100"}, {"text": "200"}, {"text": "250"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["A summer camp wants to divide students into groups of 5, 6, 10, or 15. What is the smallest number of students required for equal groups with no one left out?"],
+    "options": [{"text": "30"}, {"text": "60"}, {"text": "90"}, {"text": "120"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["Two ferries depart a dock at the same time. One returns every 36 minutes, the other every 54 minutes. When will they return together and how many trips has each made?"],
+    "options": [
+      {"text": "108 min, Trips: 3 & 2"},
+      {"text": "162 min, Trips: 4.5 & 3"},
+      {"text": "216 min, Trips: 6 & 4"},
+      {"text": "72 min, Trips: 2 & 1.33"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["A store has 56 pens, 72 pencils, and 96 erasers. What is the largest number of identical kits they can make with equal quantities of each item?"],
+    "options": [{"text": "4"}, {"text": "8"}, {"text": "16"}, {"text": "24"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Two pieces of cloth measuring 180 cm and 252 cm are to be cut into equal-length strips with no cloth left over. What is the greatest possible length of each strip?"],
+    "options": [{"text": "12 cm"}, {"text": "18 cm"}, {"text": "24 cm"}, {"text": "35 cm"}, {"text": "36 cm"}],
+    "answer": 4
+  },
+  {
+    "questionNo": 11,
+    "question": ["A gardener wants to plant 96 rose bushes and 144 tulips in rows with the same number of plants. What is the maximum number of plants in each row?"],
+    "options": [{"text": "8"}, {"text": "12"}, {"text": "24"}, {"text": "48"}],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["There are 180 boys and 225 girls in a school. The school wants to form equal-sized teams without mixing boys and girls. What is the maximum number of teams possible?"],
+    "options": [{"text": "15"}, {"text": "25"}, {"text": "45"}, {"text": "75"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": ["Sana visits the library every 3 days, and her friend Ayesha visits every 5 days. If they both visited today, after how many days will they visit again on the same day?"],
+    "options": [{"text": "8 days"}, {"text": "10 days"}, {"text": "15 days"}, {"text": "12 days"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Two bikers take 18 minutes and 24 minutes respectively to complete a round of a cycling track. After how many minutes will they meet at the starting point together again?"],
+    "options": [{"text": "72 minutes"}, {"text": "36 minutes"}, {"text": "96 minutes"}, {"text": "144 minutes"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Two cyclists are riding on a circular track. The first cyclist completes a lap in 15 minutes, while the second cyclist takes 24 minutes to complete a lap. If they start together at the same point, after how many minutes will they meet again at the starting point?"],
+    "options": [{"text": "60 minutes"}, {"text": "72 minutes"}, {"text": "120 minutes"}, {"text": "144 minutes"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": ["A train leaves the station every 18 minutes, and a bus departs from the same station every 24 minutes. If both the train and the bus leave the station together at 10:00 AM, at what time will they depart together again?"],
+    "options": [{"text": "10:36 AM"}, {"text": "10:72 AM"}, {"text": "11:10 AM"}, {"text": "11:12 AM"}],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": ["A chocolate factory has three bars of lengths 180 cm, 240 cm, and 300 cm. They want to cut them into equal pieces of maximum possible length without any leftover chocolate. How many total pieces will they get?"],
+    "options": [{"text": "12"}, {"text": "10"}, {"text": "8"}, {"text": "6"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["A printer has three machines that print 1 page every 10, 15, and 20 minutes. If they start at 8:00 AM, how many pages will be printed when they finish together for the first time?"],
+    "options": [{"text": "12"}, {"text": "13"}, {"text": "14"}, {"text": "15"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Two security alarms ring every 16 and 24 minutes. If both rang at 6:00 AM, when will they ring together again and how many times will the first alarm ring by then?"],
+    "options": [{"text": "7:12 AM, 6 times"}, {"text": "6:40 AM, 2 times"}, {"text": "7:04 AM, 4 times"}, {"text": "6:48 AM, 3 times"}],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": ["Three players complete one round of a field in 40 sec, 60 sec, and 75 sec. When will they meet again and how many rounds will each have completed?"],
+    "options": [
+      {"text": "600 sec, Rounds: 15, 10, 8"},
+      {"text": "900 sec, Rounds: 20, 15, 12"},
+      {"text": "300 sec, Rounds: 7.5, 5, 4"},
+      {"text": "1200 sec, Rounds: 30, 20, 16"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": ["Three wooden planks are 252 cm, 336 cm, and 420 cm long. A carpenter cuts them into equal sizes of the largest possible length without wasting any wood. How many pieces will he get from 252 cm and 420 cm planks?"],
+    "options": [{"text": "5"}, {"text": "8"}, {"text": "12"}, {"text": "24"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": ["Two friends, David and Sophia, are arranging their marble collections. David likes to arrange his marbles in groups of 10, while Sophia prefers to arrange hers in groups of 15. If they both have the same total number of marbles and each marble is used, what is the smallest number of marbles they could each have?"],
+    "options": [{"text": "20"}, {"text": "30"}, {"text": "45"}, {"text": "60"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": ["Three friends are running laps on a track. Runner A completes a lap every 6 minutes, Runner B completes a lap every 8 minutes, and Runner C completes a lap every 12 minutes. If they all start at the same time, after how many minutes will they all be at the starting point together again?"],
+    "options": [{"text": "12 minutes"}, {"text": "18 minutes"}, {"text": "24 minutes"}, {"text": "36 minutes"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 24,
+    "question": ["Three events are scheduled every 5, 10, and 15 days respectively. If all three events are happening today, after how many days will they occur together again?"],
+    "options": [{"text": "15 days"}, {"text": "30 days"}, {"text": "60 days"}, {"text": "45 days"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 25,
+    "question": ["A school is arranging 180 red balloons and 240 green balloons in bunches, such that all bunches have the same number of balloons. What is the largest possible number of balloons in each bunch?"],
+    "options": [{"text": "20"}, {"text": "30"}, {"text": "60"}, {"text": "120"}],
+    "answer": 2
+  },
+  {
+    "questionNo": 26,
+    "question": ["Sarah practices piano every 4 days, and she goes swimming every 6 days. If she did both today, after how many days will she do both again on the same day?"],
+    "options": [{"text": "24 days"}, {"text": "12 days"}, {"text": "6 days"}, {"text": "4 days"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 27,
+    "question": ["Three bells ring every 5, 10, and 15 minutes respectively. If they all rang together now, after how many minutes will they ring together again?"],
+    "options": [{"text": "30"}, {"text": "45"}, {"text": "15"}, {"text": "60"}],
+    "answer": 0
+  },
+  {
+    "questionNo": 28,
+    "question": ["Two cyclists take 18 minutes and 24 minutes to complete one lap around a track. After how much time will they both meet at the starting point together?"],
+    "options": [{"text": "48 minutes"}, {"text": "72 minutes"}, {"text": "96 minutes"}, {"text": "108 minutes"}],
+    "answer": 1
+  },
+  {
+    "questionNo": 29,
+    "question": ["The dimensions of a hall are 900 cm, 675 cm, and 450 cm. What is the longest measuring rod that can measure all three dimensions exactly?"],
+    "options": [{"text": "25 cm"}, {"text": "45 cm"}, {"text": "75 cm"}, {"text": "225 cm"}],
+    "answer": 3
+  },
+  {
+    "questionNo": 30,
+    "question": ["Three wooden planks of lengths 144 cm, 216 cm, and 288 cm are to be cut into equal smaller pieces of maximum possible length. How many total pieces will be obtained?"],
+    "options": [{"text": "9"}, {"text": "12"}, {"text": "18"}, {"text": "20"}],
+    "answer": 0
+  }
+]
+
+
+
+    }
+  ]
+}
